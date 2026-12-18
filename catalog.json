@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 2,
+  "revision": 3,
   "units": [
     {
       "id": "fsi-zh-orn-01",
@@ -67,7 +67,7 @@
                 ],
                 "clip": {
                   "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
-                  "start": 394.0,
+                  "start": 394,
                   "end": 395.54
                 }
               },
@@ -881,6 +881,916 @@
                     "model": "camarada-ma",
                     "goal": "No diálogo da época, o interlocutor pergunta ‘quem é ele?’. Apresente o camarada Mǎ Mínglǐ.",
                     "feedback": "Use o nome seguido de 同志; não trate o título como fórmula geral de hoje."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fsi-zh-orn-02",
+      "language": "zh",
+      "course": "FSI · Mandarim",
+      "title": "Unidade 2 · Nomes, perguntas e cumprimentos",
+      "source": {
+        "title": "Foreign Service Institute · Standard Chinese: A Modular Approach · Orientation · Unit 2",
+        "manual": "https://fsi-languages.yojik.eu/yazik/Downloads/FSI-Chinese.pdf#page=48",
+        "audio": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/",
+        "notes": "Reference List, Reference Notes e Drills, pp. 25–43 (paginação impressa). Recortes da fita de compreensão 2C-1. Atividades adaptadas para português."
+      },
+      "lessons": [
+        {
+          "id": "nome-proprio",
+          "title": "Qual é o seu nome?",
+          "sourceItems": "Nome próprio e sobrenome",
+          "minutes": 4,
+          "summary": [
+            "Em 王大年, 王 (Wáng) é o sobrenome e 大年 (Dànián) é o nome próprio. Use 姓 para indicar o sobrenome, e 叫 para dizer como a pessoa se chama. Na conversa da fita o sobrenome já é conhecido, por isso a pessoa responde só 大年.",
+            "Em 你叫什么？, 什么 ocupa o lugar do nome. Na resposta, troque 你 por 我 e ponha 大年 no lugar de 什么: 我叫大年。 Não acrescente 吗 a essa pergunta: 什么 já indica exatamente a informação que falta.",
+            "Fora desse diálogo, a pergunta com 叫 também pode pedir o nome completo. Se quiser perguntar especificamente pelo sobrenome, a fórmula polida da lição é 您贵姓？"
+          ],
+          "examples": [
+            [
+              "你叫什么？",
+              "Nǐ jiào shénme?",
+              "Como você se chama?"
+            ],
+            [
+              "我叫大年。",
+              "Wǒ jiào Dànián.",
+              "Eu me chamo Dànián."
+            ],
+            [
+              "您贵姓？",
+              "Nín guìxìng?",
+              "Qual é o seu sobrenome? (polido)"
+            ]
+          ],
+          "audio": [
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 832.98,
+              "end": 833.82,
+              "label": "你叫什么？ · Como você se chama?"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 884.31,
+              "end": 885.24,
+              "label": "您贵姓？ · Qual é o seu sobrenome? (polido)"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 802.59,
+              "end": 803.6,
+              "label": "我叫大年。 · Eu me chamo Dànián."
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "name": {
+                "han": "你叫什么？",
+                "py": "Nǐ jiào shénme?",
+                "pt": "Como você se chama?",
+                "accept": [
+                  "你叫什么？",
+                  "Nǐ jiào shénme?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 832.98,
+                  "end": 833.82
+                }
+              },
+              "surn": {
+                "han": "您贵姓？",
+                "py": "Nín guìxìng?",
+                "pt": "Qual é o seu sobrenome? (polido)",
+                "accept": [
+                  "您贵姓？",
+                  "Nín guìxìng?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 884.31,
+                  "end": 885.24
+                }
+              },
+              "dan": {
+                "han": "我叫大年。",
+                "py": "Wǒ jiào Dànián.",
+                "pt": "Eu me chamo Dànián.",
+                "accept": [
+                  "我叫大年。",
+                  "Wǒ jiào Dànián."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 802.59,
+                  "end": 803.6
+                }
+              },
+              "merc": {
+                "han": "我叫美玲。",
+                "py": "Wǒ jiào Měilíng.",
+                "pt": "Eu me chamo Měilíng.",
+                "accept": [
+                  "我叫美玲。",
+                  "Wǒ jiào Měilíng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 834.27,
+                  "end": 835.39
+                }
+              },
+              "full": {
+                "han": "我是王大年。",
+                "py": "Wǒ shì Wáng Dànián.",
+                "pt": "Eu sou Wáng Dànián.",
+                "accept": [
+                  "我是王大年。",
+                  "Wǒ shì Wáng Dànián."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 107.53,
+                  "end": 108.71
+                }
+              },
+              "wang": {
+                "han": "我姓王。",
+                "py": "Wǒ xìng Wáng.",
+                "pt": "Meu sobrenome é Wáng.",
+                "accept": [
+                  "我姓王。",
+                  "Wǒ xìng Wáng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 418.98,
+                  "end": 420
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "name",
+                    "opts": [
+                      "Como você se chama?",
+                      "Qual é o seu sobrenome? (polido)",
+                      "Você é o senhor Wáng?"
+                    ],
+                    "ok": 0,
+                    "feedback": "叫 introduz a pergunta sobre o nome; 贵姓 é sobre o sobrenome."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "surn",
+                    "opts": [
+                      "Como você se chama?",
+                      "Qual é o seu sobrenome? (polido)",
+                      "Seu sobrenome é Wáng?"
+                    ],
+                    "ok": 1,
+                    "feedback": "贵姓 pede o sobrenome, sem sugerir um."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "dan",
+                    "opts": [
+                      "Meu sobrenome é Wáng.",
+                      "Eu sou Wáng Dànián.",
+                      "Eu me chamo Dànián."
+                    ],
+                    "ok": 2,
+                    "feedback": "大年 é o nome próprio; aqui não se repete o sobrenome 王."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "name",
+                    "model": "dan",
+                    "goal": "Responda que você se chama Dànián.",
+                    "feedback": "Troque 你 por 我 e coloque 大年 no lugar de 什么."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "dan",
+                    "model": "merc",
+                    "goal": "Agora diga que você se chama Měilíng (美玲).",
+                    "feedback": "Mantenha 我叫 e mude só o nome."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "full",
+                    "model": "wang",
+                    "goal": "Diga apenas o sobrenome da pessoa que se apresenta: ‘Meu sobrenome é Wáng’.",
+                    "feedback": "O sobrenome é 王. Use 姓, não 是."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "name",
+                    "model": "dan",
+                    "goal": "Seu nome próprio é Dànián. Responda em voz alta.",
+                    "feedback": "O nome ocupa o lugar de 什么."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "surn",
+                    "model": "wang",
+                    "goal": "Seu sobrenome é Wáng. Responda em voz alta.",
+                    "feedback": "A resposta é 我姓 seguido do sobrenome."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "name",
+                    "model": "merc",
+                    "goal": "Desta vez seu nome é Měilíng. Responda em voz alta.",
+                    "feedback": "O novo nome não muda a estrutura."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "pergunta-ma",
+          "title": "Como confirmar uma informação?",
+          "sourceItems": "Perguntas de sim ou não",
+          "minutes": 4,
+          "summary": [
+            "Para transformar uma afirmação em pergunta de sim ou não, mantenha a ordem e coloque 吗 no fim. Em 你姓王吗？, quem pergunta já sugere Wáng e quer que você confirme ou negue.",
+            "Compare 你姓王吗？ com 您贵姓？. A primeira pergunta pede confirmação; a segunda pede o sobrenome, sem sugerir nenhum. O 吗 só entra na primeira.",
+            "Uma resposta pode repetir a estrutura relevante. Para confirmar 你姓王吗？, diga 我姓王。 Mude 你 para 我 porque agora você está falando de si mesmo."
+          ],
+          "examples": [
+            [
+              "你姓王吗？",
+              "Nǐ xìng Wáng ma?",
+              "Seu sobrenome é Wáng?"
+            ],
+            [
+              "我姓王。",
+              "Wǒ xìng Wáng.",
+              "Meu sobrenome é Wáng."
+            ],
+            [
+              "你是王先生吗？",
+              "Nǐ shì Wáng xiānsheng ma?",
+              "Você é o senhor Wáng?"
+            ]
+          ],
+          "audio": [
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 402.67,
+              "end": 403.79,
+              "label": "你姓王吗？ · Seu sobrenome é Wáng?"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 103.32,
+              "end": 104.68,
+              "label": "你是王先生吗？ · Você é o senhor Wáng?"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 418.98,
+              "end": 420,
+              "label": "我姓王。 · Meu sobrenome é Wáng."
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "snq": {
+                "han": "你姓王吗？",
+                "py": "Nǐ xìng Wáng ma?",
+                "pt": "Seu sobrenome é Wáng?",
+                "accept": [
+                  "你姓王吗？",
+                  "Nǐ xìng Wáng ma?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 402.67,
+                  "end": 403.79
+                }
+              },
+              "idq": {
+                "han": "你是王先生吗？",
+                "py": "Nǐ shì Wáng xiānsheng ma?",
+                "pt": "Você é o senhor Wáng?",
+                "accept": [
+                  "你是王先生吗？",
+                  "Nǐ shì Wáng xiānsheng ma?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 103.32,
+                  "end": 104.68
+                }
+              },
+              "wang": {
+                "han": "我姓王。",
+                "py": "Wǒ xìng Wáng.",
+                "pt": "Meu sobrenome é Wáng.",
+                "accept": [
+                  "我姓王。",
+                  "Wǒ xìng Wáng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 418.98,
+                  "end": 420
+                }
+              },
+              "full": {
+                "han": "我是王大年。",
+                "py": "Wǒ shì Wáng Dànián.",
+                "pt": "Eu sou Wáng Dànián.",
+                "accept": [
+                  "我是王大年。",
+                  "Wǒ shì Wáng Dànián."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 107.53,
+                  "end": 108.71
+                }
+              },
+              "dan": {
+                "han": "我叫大年。",
+                "py": "Wǒ jiào Dànián.",
+                "pt": "Eu me chamo Dànián.",
+                "accept": [
+                  "我叫大年。",
+                  "Wǒ jiào Dànián."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 802.59,
+                  "end": 803.6
+                }
+              },
+              "name": {
+                "han": "你叫什么？",
+                "py": "Nǐ jiào shénme?",
+                "pt": "Como você se chama?",
+                "accept": [
+                  "你叫什么？",
+                  "Nǐ jiào shénme?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 832.98,
+                  "end": 833.82
+                }
+              },
+              "merc": {
+                "han": "我叫美玲。",
+                "py": "Wǒ jiào Měilíng.",
+                "pt": "Eu me chamo Měilíng.",
+                "accept": [
+                  "我叫美玲。",
+                  "Wǒ jiào Měilíng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 834.27,
+                  "end": 835.39
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "snq",
+                    "opts": [
+                      "Qual é o seu sobrenome? (polido)",
+                      "Seu sobrenome é Wáng?",
+                      "Meu sobrenome é Wáng."
+                    ],
+                    "ok": 1,
+                    "feedback": "O 吗 torna a informação uma hipótese."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "idq",
+                    "opts": [
+                      "Como você se chama?",
+                      "Seu sobrenome é Wáng?",
+                      "Você é o senhor Wáng?"
+                    ],
+                    "ok": 2,
+                    "feedback": "是 identifica a pessoa; 姓 indica sobrenome."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "wang",
+                    "opts": [
+                      "Meu sobrenome é Wáng.",
+                      "Seu sobrenome é Wáng?",
+                      "Eu me chamo Dànián."
+                    ],
+                    "ok": 0,
+                    "feedback": "Na afirmação não há 吗."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "wang",
+                    "model": "snq",
+                    "goal": "Pergunte à outra pessoa se o sobrenome dela é Wáng.",
+                    "feedback": "Mude 我 para 你 e acrescente 吗."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "full",
+                    "model": "idq",
+                    "goal": "Pergunte à outra pessoa se ela é o senhor Wáng.",
+                    "feedback": "Troque 我 por 你, conserve o sobrenome, use o tratamento 先生 e acrescente 吗."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "dan",
+                    "model": "name",
+                    "goal": "Em vez de afirmar que se chama Dànián, pergunte como a outra pessoa se chama.",
+                    "feedback": "Troque 我 por 你 e 大年 por 什么. Não acrescente 吗."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "snq",
+                    "model": "wang",
+                    "goal": "Confirme que seu sobrenome é Wáng.",
+                    "feedback": "Você pode responder repetindo 我姓王."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "idq",
+                    "model": "full",
+                    "goal": "O senhor Wáng é você. Responda se apresentando com o nome completo Wáng Dànián.",
+                    "feedback": "O áudio-modelo confirma a identidade com 我是 seguido do nome completo."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "name",
+                    "model": "merc",
+                    "goal": "A pergunta não sugere nenhum nome. Responda que você se chama Měilíng.",
+                    "feedback": "A pergunta com 什么 pede a informação: responda com 我叫 e o nome."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "negacao-bu",
+          "title": "Como negar sem trocar a ordem?",
+          "sourceItems": "Afirmação e negação",
+          "minutes": 4,
+          "summary": [
+            "Para negar nestes exemplos, ponha 不 imediatamente antes do verbo: 我是… vira 我不是…; 我姓… vira 我不姓…。 O nome continua no mesmo lugar. Na resposta negativa, não mantenha o 吗 da pergunta.",
+            "Não mude o caractere 不. Na fala, o tom muda: isolado é bù; antes de um quarto tom é bú. Assim, você vai ouvir bú shì, bú xìng e bú jiào.",
+            "Para negar a identidade de alguém, retome 是. Para negar um sobrenome, retome 姓. Traduzir os dois como se fossem o mesmo ‘não’ apaga a diferença que importa."
+          ],
+          "examples": [
+            [
+              "我不是王先生。",
+              "Wǒ bú shì Wáng xiānsheng.",
+              "Eu não sou o senhor Wáng."
+            ],
+            [
+              "我不姓王。",
+              "Wǒ bú xìng Wáng.",
+              "Meu sobrenome não é Wáng."
+            ],
+            [
+              "我不叫大年。",
+              "Wǒ bú jiào Dànián.",
+              "Eu não me chamo Dànián."
+            ]
+          ],
+          "audio": [
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 1293.38,
+              "end": 1294.02,
+              "label": "不是。 · Não sou."
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 427.03,
+              "end": 428.19,
+              "label": "我不姓王。 · Meu sobrenome não é Wáng."
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 402.67,
+              "end": 403.79,
+              "label": "你姓王吗？ · Seu sobrenome é Wáng?"
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "notbe": {
+                "han": "不是。",
+                "py": "Bú shì.",
+                "pt": "Não sou.",
+                "accept": [
+                  "不是。",
+                  "Bú shì."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 1293.38,
+                  "end": 1294.02
+                }
+              },
+              "nosn": {
+                "han": "我不姓王。",
+                "py": "Wǒ bú xìng Wáng.",
+                "pt": "Meu sobrenome não é Wáng.",
+                "accept": [
+                  "我不姓王。",
+                  "Wǒ bú xìng Wáng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 427.03,
+                  "end": 428.19
+                }
+              },
+              "snq": {
+                "han": "你姓王吗？",
+                "py": "Nǐ xìng Wáng ma?",
+                "pt": "Seu sobrenome é Wáng?",
+                "accept": [
+                  "你姓王吗？",
+                  "Nǐ xìng Wáng ma?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 402.67,
+                  "end": 403.79
+                }
+              },
+              "idq": {
+                "han": "你是王先生吗？",
+                "py": "Nǐ shì Wáng xiānsheng ma?",
+                "pt": "Você é o senhor Wáng?",
+                "accept": [
+                  "你是王先生吗？",
+                  "Nǐ shì Wáng xiānsheng ma?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 103.32,
+                  "end": 104.68
+                }
+              },
+              "wang": {
+                "han": "我姓王。",
+                "py": "Wǒ xìng Wáng.",
+                "pt": "Meu sobrenome é Wáng.",
+                "accept": [
+                  "我姓王。",
+                  "Wǒ xìng Wáng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 418.98,
+                  "end": 420
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "notbe",
+                    "opts": [
+                      "Não sou.",
+                      "Meu sobrenome não é Wáng.",
+                      "Você é o senhor Wáng?"
+                    ],
+                    "ok": 0,
+                    "feedback": "不是 nega a identidade. A fala curta não repete o nome da pergunta."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "nosn",
+                    "opts": [
+                      "Eu não sou o senhor Wáng.",
+                      "Meu sobrenome não é Wáng.",
+                      "Meu sobrenome é Wáng."
+                    ],
+                    "ok": 1,
+                    "feedback": "不姓 nega o sobrenome."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "snq",
+                    "opts": [
+                      "Meu sobrenome não é Wáng.",
+                      "Eu não sou o senhor Wáng.",
+                      "Seu sobrenome é Wáng?"
+                    ],
+                    "ok": 2,
+                    "feedback": "吗 pede confirmação; a pergunta ainda não nega nada."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "idq",
+                    "model": "notbe",
+                    "goal": "Responda ‘Não sou’, com a forma curta que retoma 是.",
+                    "feedback": "Use 不是. A identidade já está clara na pergunta."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "wang",
+                    "model": "nosn",
+                    "goal": "Negue que o seu sobrenome seja Wáng.",
+                    "feedback": "Ponha 不 imediatamente antes de 姓."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "nosn",
+                    "model": "wang",
+                    "goal": "Retire a negação e diga que seu sobrenome é Wáng.",
+                    "feedback": "Tire 不, mantendo a ordem e o verbo 姓."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "idq",
+                    "model": "notbe",
+                    "goal": "Responda que você não é o senhor Wáng. Use a resposta curta.",
+                    "feedback": "Basta dizer 不是. Não é preciso repetir o nome."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "snq",
+                    "model": "nosn",
+                    "goal": "Responda que o seu sobrenome não é Wáng.",
+                    "feedback": "Como a pergunta usa 姓, a negação é 不姓."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "snq",
+                    "model": "wang",
+                    "goal": "Agora confirme que seu sobrenome é Wáng, em vez de negá-lo.",
+                    "feedback": "Diga 我姓王, sem 不."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "cumprimentos",
+          "title": "Tudo bem? E você?",
+          "sourceItems": "Cumprimentos e pergunta de volta",
+          "minutes": 4,
+          "summary": [
+            "Na conversa da fita, 你好啊？ é uma saudação que convida a responder. 啊 dá à fala um jeito mais conversado; não faz o mesmo trabalho que 吗. Fora desse diálogo, 你好 por si só também pode significar simplesmente ‘olá’.",
+            "我好。你呢？ tem duas partes: ‘Estou bem’ e ‘E você?’. 呢 devolve a pergunta que já ficou clara na conversa. Não é preciso repetir toda a frase.",
+            "Na resposta final, 好，谢谢 basta. 好 significa ‘bem’ nesse contexto, e o interlocutor entende de quem se fala sem ouvir 我 de novo. É a fórmula desse diálogo, não a única resposta possível."
+          ],
+          "examples": [
+            [
+              "你好啊？",
+              "Nǐ hǎo a?",
+              "Como vai?"
+            ],
+            [
+              "我好。你呢？",
+              "Wǒ hǎo. Nǐ ne?",
+              "Estou bem. E você?"
+            ],
+            [
+              "好，谢谢。",
+              "Hǎo, xièxie.",
+              "Bem, obrigado(a)."
+            ]
+          ],
+          "audio": [
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 931.23,
+              "end": 932.2,
+              "label": "你好啊？ · Como vai?"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 1401.12,
+              "end": 1401.83,
+              "label": "你呢？ · E você?"
+            },
+            {
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+              "start": 1424.53,
+              "end": 1425.76,
+              "label": "好，谢谢。 · Bem, obrigado(a)."
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "hi": {
+                "han": "你好啊？",
+                "py": "Nǐ hǎo a?",
+                "pt": "Como vai?",
+                "accept": [
+                  "你好啊？",
+                  "Nǐ hǎo a?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 931.23,
+                  "end": 932.2
+                }
+              },
+              "andyou": {
+                "han": "你呢？",
+                "py": "Nǐ ne?",
+                "pt": "E você?",
+                "accept": [
+                  "你呢？",
+                  "Nǐ ne?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 1401.12,
+                  "end": 1401.83
+                }
+              },
+              "thanks": {
+                "han": "好，谢谢。",
+                "py": "Hǎo, xièxie.",
+                "pt": "Bem, obrigado(a).",
+                "accept": [
+                  "好，谢谢。",
+                  "Hǎo, xièxie."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 1424.53,
+                  "end": 1425.76
+                }
+              },
+              "okfine": {
+                "han": "我好。",
+                "py": "Wǒ hǎo.",
+                "pt": "Estou bem.",
+                "accept": [
+                  "我好。",
+                  "Wǒ hǎo."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2002%20-%20Tape%202C-1.mp3",
+                  "start": 935.47,
+                  "end": 936.28
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "hi",
+                    "opts": [
+                      "Estou bem.",
+                      "Como vai?",
+                      "Bem, obrigado(a)."
+                    ],
+                    "ok": 1,
+                    "feedback": "É a saudação que inicia a troca."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "andyou",
+                    "opts": [
+                      "Como vai?",
+                      "Bem, obrigado(a).",
+                      "E você?"
+                    ],
+                    "ok": 2,
+                    "feedback": "你呢 devolve a pergunta ao interlocutor."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "thanks",
+                    "opts": [
+                      "Bem, obrigado(a).",
+                      "Estou bem.",
+                      "Como vai?"
+                    ],
+                    "ok": 0,
+                    "feedback": "谢谢 agradece e encerra esta troca."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "hi",
+                    "model": "okfine",
+                    "goal": "Escreva ‘Estou bem’.",
+                    "feedback": "Na resposta, 我 toma o lugar de 你 e 啊 não é necessário."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "okfine",
+                    "model": "andyou",
+                    "goal": "Agora devolva a pergunta com ‘E você?’",
+                    "feedback": "Use 你 para a outra pessoa e acrescente 呢."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "andyou",
+                    "model": "thanks",
+                    "goal": "Escreva ‘Bem, obrigado(a)’ sem perguntar de volta.",
+                    "feedback": "Use 好 e agradeça com 谢谢."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "hi",
+                    "model": "okfine",
+                    "goal": "Diga que você está bem.",
+                    "feedback": "Use 我好."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "andyou",
+                    "model": "thanks",
+                    "goal": "Responda à pergunta de volta e agradeça.",
+                    "feedback": "好，谢谢 encerra a troca nesta gravação."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "okfine",
+                    "model": "andyou",
+                    "goal": "Você quer saber como a outra pessoa está. Devolva a pergunta.",
+                    "feedback": "Neste contexto basta 你呢."
                   }
                 ]
               }
