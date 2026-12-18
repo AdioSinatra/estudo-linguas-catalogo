@@ -1,0 +1,893 @@
+{
+  "schema": 2,
+  "revision": 2,
+  "units": [
+    {
+      "id": "fsi-zh-orn-01",
+      "language": "zh",
+      "course": "FSI · Mandarim",
+      "title": "Unidade 1 · Nomes, sobrenomes e tratamento",
+      "source": {
+        "title": "Foreign Service Institute · Standard Chinese: A Modular Approach · Orientation · Unit 1",
+        "manual": "https://fsi-languages.yojik.eu/yazik/Downloads/FSI-Chinese.pdf#page=32",
+        "audio": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/",
+        "notes": "Reference List, Reference Notes e Drills, pp. 14–24 (paginação impressa). Áudio: fita 1C-1. Tempos em segundos no MP3 do Yojik."
+      },
+      "lessons": [
+        {
+          "id": "identificar",
+          "title": "Quem é essa pessoa?",
+          "minutes": 4,
+          "sourceItems": "1–4",
+          "summary": [
+            "Use 是 (shì) para identificar alguém. Em 他是马明理 (Tā shì Mǎ Mínglǐ), 他 é a pessoa de quem falamos; 马明理 é a identidade dela.",
+            "Para perguntar quem é essa pessoa, troque só o nome por 谁 (shéi): 他是谁？ A pergunta não desloca 谁 para o início. Na resposta, coloque o nome no mesmo lugar em que estava 谁: 他是马明理。",
+            "Em uma conversa, se alguém pergunta a você 你是谁？, mude 你 (você) para 我 (eu) ao responder. A ordem continua a mesma. A pergunta direta é útil no exercício, mas pode soar abrupta em situações reais."
+          ],
+          "examples": [
+            [
+              "他是谁？",
+              "Tā shì shéi?",
+              "Quem é ele?"
+            ],
+            [
+              "他是马明理。",
+              "Tā shì Mǎ Mínglǐ.",
+              "Ele é Mǎ Mínglǐ."
+            ],
+            [
+              "我是胡美玲。",
+              "Wǒ shì Hú Měilíng.",
+              "Eu sou Hú Měilíng."
+            ]
+          ],
+          "audio": [
+            {
+              "label": "Apresentação de Wáng Dànián",
+              "start": 64.7,
+              "end": 80.38,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            },
+            {
+              "label": "Quem é ele?",
+              "start": 382.7,
+              "end": 396.04,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "ele-ma": {
+                "han": "他是马明理。",
+                "py": "Tā shì Mǎ Mínglǐ.",
+                "pt": "Ele é Mǎ Mínglǐ.",
+                "accept": [
+                  "他是马明理。",
+                  "Tā shì Mǎ Mínglǐ."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 394.0,
+                  "end": 395.54
+                }
+              },
+              "quem": {
+                "han": "你是谁？",
+                "py": "Nǐ shì shéi?",
+                "pt": "Quem é você?",
+                "accept": [
+                  "你是谁？",
+                  "Nǐ shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 326.63,
+                  "end": 327.79
+                }
+              },
+              "quem-ele": {
+                "han": "他是谁？",
+                "py": "Tā shì shéi?",
+                "pt": "Quem é ele?",
+                "accept": [
+                  "他是谁？",
+                  "Tā shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 387.16,
+                  "end": 388.36
+                }
+              },
+              "sou-hu": {
+                "han": "我是胡美玲。",
+                "py": "Wǒ shì Hú Měilíng.",
+                "pt": "Eu sou Hú Měilíng.",
+                "accept": [
+                  "我是胡美玲。",
+                  "Wǒ shì Hú Měilíng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 327.89,
+                  "end": 329.39
+                }
+              },
+              "sou-wang": {
+                "han": "我是王大年。",
+                "py": "Wǒ shì Wáng Dànián.",
+                "pt": "Eu sou Wáng Dànián.",
+                "accept": [
+                  "我是王大年。",
+                  "Wǒ shì Wáng Dànián."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 74.18,
+                  "end": 75.72
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "quem-ele",
+                    "opts": [
+                      "Quem é você?",
+                      "Quem é ele?",
+                      "Ele é Mǎ Mínglǐ."
+                    ],
+                    "ok": 1,
+                    "feedback": "他 aponta para alguém de quem se fala."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "sou-hu",
+                    "opts": [
+                      "Eu sou Hú Měilíng.",
+                      "Eu sou Wáng Dànián.",
+                      "Quem é você?"
+                    ],
+                    "ok": 0,
+                    "feedback": "我是 apresenta quem está falando."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "ele-ma",
+                    "opts": [
+                      "Quem é ele?",
+                      "Eu sou Hú Měilíng.",
+                      "Ele é Mǎ Mínglǐ."
+                    ],
+                    "ok": 2,
+                    "feedback": "O nome ocupa a mesma posição que 谁."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "ele-ma",
+                    "model": "quem-ele",
+                    "goal": "Troque o nome dele por ‘quem’. Mantenha ‘ele é’.",
+                    "feedback": "谁 fica depois de 是."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "sou-hu",
+                    "model": "sou-wang",
+                    "goal": "Mude só o nome: agora você é Wáng Dànián.",
+                    "feedback": "Conserve 我是; substitua o nome completo."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "quem",
+                    "model": "quem-ele",
+                    "goal": "Troque ‘você’ por ‘ele’, sem mexer no resto da pergunta.",
+                    "feedback": "Só muda o pronome: 你 → 他."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "quem",
+                    "model": "sou-hu",
+                    "goal": "Ouça e se apresente como Hú Měilíng.",
+                    "feedback": "Na resposta, 你 dá lugar a 我."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "quem-ele",
+                    "model": "ele-ma",
+                    "goal": "Ouça e diga que a pessoa é Mǎ Mínglǐ.",
+                    "feedback": "Como vocês estão falando de outra pessoa, 他 não muda."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "quem",
+                    "model": "sou-wang",
+                    "goal": "Ouça e se apresente como Wáng Dànián.",
+                    "feedback": "Diga 我是 seguido do nome inteiro."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "sobrenome",
+          "title": "Qual é o sobrenome?",
+          "minutes": 4,
+          "sourceItems": "5–6",
+          "summary": [
+            "姓 (xìng) já funciona como verbo: 我姓王 significa ‘meu sobrenome é Wáng’. Para essa construção não é preciso acrescentar 是 entre 我 e 姓.",
+            "Substitua o sobrenome por 什么 (shénme, ‘o quê’) para perguntar: 你姓什么？ Na resposta sobre si, troque 你 por 我 e ponha o sobrenome no lugar de 什么: 我姓王。",
+            "Compare as duas perguntas: 你是谁？ pede a identidade; 你姓什么？ pede só o sobrenome. Com 他, a pessoa de quem se fala não muda na resposta."
+          ],
+          "examples": [
+            [
+              "你姓什么？",
+              "Nǐ xìng shénme?",
+              "Qual é o seu sobrenome?"
+            ],
+            [
+              "我姓王。",
+              "Wǒ xìng Wáng.",
+              "Meu sobrenome é Wáng."
+            ],
+            [
+              "他姓马。",
+              "Tā xìng Mǎ.",
+              "O sobrenome dele é Mǎ."
+            ]
+          ],
+          "audio": [
+            {
+              "label": "Pergunta e resposta sobre sobrenome",
+              "start": 580.75,
+              "end": 595.65,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            },
+            {
+              "label": "Só em mandarim",
+              "start": 701.05,
+              "end": 713.45,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "sob-hu": {
+                "han": "我姓胡。",
+                "py": "Wǒ xìng Hú.",
+                "pt": "Meu sobrenome é Hú.",
+                "accept": [
+                  "我姓胡。",
+                  "Wǒ xìng Hú."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 1288.83,
+                  "end": 1290.12
+                }
+              },
+              "sob-ma": {
+                "han": "他姓马。",
+                "py": "Tā xìng Mǎ.",
+                "pt": "O sobrenome dele é Mǎ.",
+                "accept": [
+                  "他姓马。",
+                  "Tā xìng Mǎ."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 729.7,
+                  "end": 730.98
+                }
+              },
+              "sob-wang": {
+                "han": "我姓王。",
+                "py": "Wǒ xìng Wáng.",
+                "pt": "Meu sobrenome é Wáng.",
+                "accept": [
+                  "我姓王。",
+                  "Wǒ xìng Wáng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 592.39,
+                  "end": 593.69
+                }
+              },
+              "sobrenome": {
+                "han": "你姓什么？",
+                "py": "Nǐ xìng shénme?",
+                "pt": "Qual é o seu sobrenome?",
+                "accept": [
+                  "你姓什么？",
+                  "Nǐ xìng shénme?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 585.17,
+                  "end": 586.42
+                }
+              },
+              "sobrenome-ele": {
+                "han": "他姓什么？",
+                "py": "Tā xìng shénme?",
+                "pt": "Qual é o sobrenome dele?",
+                "accept": [
+                  "他姓什么？",
+                  "Tā xìng shénme?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 722.35,
+                  "end": 723.62
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "sobrenome",
+                    "opts": [
+                      "Quem é você?",
+                      "Qual é o seu sobrenome?",
+                      "Meu sobrenome é Wáng."
+                    ],
+                    "ok": 1,
+                    "feedback": "姓 pergunta pelo sobrenome; 是, pela identidade."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "sob-wang",
+                    "opts": [
+                      "Meu sobrenome é Wáng.",
+                      "Meu sobrenome é Hú.",
+                      "Qual é o sobrenome dele?"
+                    ],
+                    "ok": 0,
+                    "feedback": "我姓王 dá só o sobrenome."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "sobrenome-ele",
+                    "opts": [
+                      "Quem é ele?",
+                      "Qual é o seu sobrenome?",
+                      "Qual é o sobrenome dele?"
+                    ],
+                    "ok": 2,
+                    "feedback": "他 é ‘ele’; 你 seria ‘você’."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "sob-wang",
+                    "model": "sob-hu",
+                    "goal": "Mantenha ‘meu sobrenome é’. Troque Wáng por Hú.",
+                    "feedback": "A estrutura é 我 + 姓 + sobrenome."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "sobrenome",
+                    "model": "sobrenome-ele",
+                    "goal": "Mude a pergunta de ‘seu sobrenome’ para ‘o sobrenome dele’.",
+                    "feedback": "Troque 你 por 他 e conserve 姓什么."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "sob-hu",
+                    "model": "sob-wang",
+                    "goal": "Agora troque Hú por Wáng. Não acrescente 是.",
+                    "feedback": "姓 já funciona como verbo."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "sobrenome",
+                    "model": "sob-wang",
+                    "goal": "Ouça e responda como se seu sobrenome fosse Wáng.",
+                    "feedback": "Use 我姓, sem 是."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "sobrenome",
+                    "model": "sob-hu",
+                    "goal": "Agora responda como se seu sobrenome fosse Hú.",
+                    "feedback": "Dê só o sobrenome, não o nome completo."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "sobrenome-ele",
+                    "model": "sob-ma",
+                    "goal": "Agora responda sobre outra pessoa: o sobrenome dele é Mǎ.",
+                    "feedback": "Mantenha 他 e coloque 马 no lugar de 什么."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "senhor",
+          "title": "Dizer “senhor” e falar com alguém",
+          "minutes": 4,
+          "sourceItems": "7–10",
+          "summary": [
+            "先生 (xiānsheng) vem depois do sobrenome ou do nome completo: 马先生, ‘sr. Mǎ’. Depois de 是, você pode usar o nome sozinho ou o nome com o título, conforme o contexto.",
+            "Compare 他是马先生 (ele é o sr. Mǎ) com 王先生，他是谁？ (sr. Wáng, quem é ele?). No segundo caso, 王先生 é a pessoa a quem você fala; 他 é uma terceira pessoa.",
+            "Ao se apresentar, não use 先生 para si. Use o nome com 我是 ou diga apenas o sobrenome com 我姓. Na gravação, você também ouve 先生 sozinho como ‘senhor’, ao chamar alguém."
+          ],
+          "examples": [
+            [
+              "他是马先生。",
+              "Tā shì Mǎ xiānsheng.",
+              "Ele é o sr. Mǎ."
+            ],
+            [
+              "王先生，他是谁？",
+              "Wáng xiānsheng, tā shì shéi?",
+              "Sr. Wáng, quem é ele?"
+            ]
+          ],
+          "audio": [
+            {
+              "label": "Sobrenome seguido do título",
+              "start": 864.02,
+              "end": 878.39,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            },
+            {
+              "label": "Chamando o sr. Wáng",
+              "start": 908.05,
+              "end": 926.77,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "quem": {
+                "han": "你是谁？",
+                "py": "Nǐ shì shéi?",
+                "pt": "Quem é você?",
+                "accept": [
+                  "你是谁？",
+                  "Nǐ shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 326.63,
+                  "end": 327.79
+                }
+              },
+              "quem-ele": {
+                "han": "他是谁？",
+                "py": "Tā shì shéi?",
+                "pt": "Quem é ele?",
+                "accept": [
+                  "他是谁？",
+                  "Tā shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 387.16,
+                  "end": 388.36
+                }
+              },
+              "sou-hu": {
+                "han": "我是胡美玲。",
+                "py": "Wǒ shì Hú Měilíng.",
+                "pt": "Eu sou Hú Měilíng.",
+                "accept": [
+                  "我是胡美玲。",
+                  "Wǒ shì Hú Měilíng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 327.89,
+                  "end": 329.39
+                }
+              },
+              "sr-ma": {
+                "han": "他是马先生。",
+                "py": "Tā shì Mǎ xiānsheng.",
+                "pt": "Ele é o sr. Mǎ.",
+                "accept": [
+                  "他是马先生。",
+                  "Tā shì Mǎ xiānsheng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 874.91,
+                  "end": 876.42
+                }
+              },
+              "sr-ma-full": {
+                "han": "他是马明理先生。",
+                "py": "Tā shì Mǎ Mínglǐ xiānsheng.",
+                "pt": "Ele é o sr. Mǎ Mínglǐ.",
+                "accept": [
+                  "他是马明理先生。",
+                  "Tā shì Mǎ Mínglǐ xiānsheng."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 923.41,
+                  "end": 925.32
+                }
+              },
+              "sr-wang-pergunta": {
+                "han": "王先生，他是谁？",
+                "py": "Wáng xiānsheng, tā shì shéi?",
+                "pt": "Sr. Wáng, quem é ele?",
+                "accept": [
+                  "王先生，他是谁？",
+                  "Wáng xiānsheng, tā shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 915.43,
+                  "end": 917.52
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "sr-ma",
+                    "opts": [
+                      "Ele é o sr. Mǎ Mínglǐ.",
+                      "Ele é o sr. Mǎ.",
+                      "Sr. Wáng, quem é ele?"
+                    ],
+                    "ok": 1,
+                    "feedback": "马先生 identifica o sr. Mǎ pelo sobrenome."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "sr-wang-pergunta",
+                    "opts": [
+                      "Ele é o sr. Mǎ.",
+                      "Quem é ele?",
+                      "Sr. Wáng, quem é ele?"
+                    ],
+                    "ok": 2,
+                    "feedback": "A pessoa chamada no início é Wáng; ‘ele’ é outro."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "sr-ma-full",
+                    "opts": [
+                      "Ele é o sr. Mǎ Mínglǐ.",
+                      "Ele é o sr. Mǎ.",
+                      "Sr. Wáng, quem é ele?"
+                    ],
+                    "ok": 0,
+                    "feedback": "先生 também pode vir depois do nome inteiro."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "sr-ma",
+                    "model": "sr-ma-full",
+                    "goal": "Expanda Mǎ para Mǎ Mínglǐ, preservando o título.",
+                    "feedback": "Ponha 先生 depois do nome completo."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "sr-ma-full",
+                    "model": "sr-ma",
+                    "goal": "Agora encurte o nome para o sobrenome. Conserve o título.",
+                    "feedback": "马先生 é sobrenome + título."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "sr-wang-pergunta",
+                    "model": "quem-ele",
+                    "goal": "Retire só o chamamento ‘Sr. Wáng’. Escreva a pergunta que sobra.",
+                    "feedback": "他是谁 funciona sem o vocativo."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "sr-wang-pergunta",
+                    "model": "sr-ma",
+                    "goal": "Você está sendo chamado de sr. Wáng. Responda: ‘Ele é o sr. Mǎ’.",
+                    "feedback": "Responda sobre 他, não sobre você."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "sr-wang-pergunta",
+                    "model": "sr-ma-full",
+                    "goal": "Agora identifique o mesmo homem usando o nome inteiro e o título.",
+                    "feedback": "O grupo 马明理先生 vem depois de 是."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "quem",
+                    "model": "sou-hu",
+                    "goal": "Você é Hú Měilíng. Apresente-se sem pôr um título no seu nome.",
+                    "feedback": "Use 我是 e o nome; não se chame de 先生."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tratamentos",
+          "title": "Tratamentos nas gravações do FSI",
+          "minutes": 4,
+          "sourceItems": "11–16",
+          "summary": [
+            "他 (ele) e 她 (ela) se escrevem de maneira diferente, mas ambos se pronunciam tā. Sem mais contexto, não dá para distinguir os dois pelo áudio. O nome e o título podem ajudar a interpretar a fala.",
+            "O FSI registra 太太 (tàitai, aproximadamente ‘senhora’), 小姐 (xiǎojiě, ‘senhorita’) e 同志 (tóngzhì, ‘camarada’). Quando ligados ao nome no exercício, esses títulos vêm depois dele.",
+            "As formas de tratamento são apresentadas para entender gravações da época do curso, não como fórmulas universais para conversas de hoje. A habilidade que vale praticar aqui é perceber a posição do título e reconhecer os termos no áudio."
+          ],
+          "examples": [
+            [
+              "她是马太太。",
+              "Tā shì Mǎ tàitai.",
+              "Ela é a sra. Mǎ."
+            ],
+            [
+              "她是马小姐。",
+              "Tā shì Mǎ xiǎojiě.",
+              "Ela é a srta. Mǎ."
+            ],
+            [
+              "她是方宝兰同志。",
+              "Tā shì Fāng Bǎolán tóngzhì.",
+              "Ela é a camarada Fāng Bǎolán."
+            ]
+          ],
+          "audio": [
+            {
+              "label": "太太 · duas respostas em mandarim",
+              "start": 1001.08,
+              "end": 1009.42,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            },
+            {
+              "label": "小姐 · a srta. Mǎ",
+              "start": 1040.45,
+              "end": 1045.75,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            },
+            {
+              "label": "同志 · Fāng Bǎolán",
+              "start": 1195.92,
+              "end": 1210.08,
+              "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3"
+            }
+          ],
+          "practice": {
+            "phrases": {
+              "camarada-fang": {
+                "han": "她是方宝兰同志。",
+                "py": "Tā shì Fāng Bǎolán tóngzhì.",
+                "pt": "Ela é a camarada Fāng Bǎolán.",
+                "accept": [
+                  "她是方宝兰同志。",
+                  "Tā shì Fāng Bǎolán tóngzhì."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 1207.56,
+                  "end": 1209.6
+                }
+              },
+              "camarada-ma": {
+                "han": "他是马明理同志。",
+                "py": "Tā shì Mǎ Mínglǐ tóngzhì.",
+                "pt": "Ele é o camarada Mǎ Mínglǐ.",
+                "accept": [
+                  "他是马明理同志。",
+                  "Tā shì Mǎ Mínglǐ tóngzhì."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 1163.47,
+                  "end": 1165.29
+                }
+              },
+              "camarada-pergunta": {
+                "han": "同志，他是谁？",
+                "py": "Tóngzhì, tā shì shéi?",
+                "pt": "Camarada, quem é ele?",
+                "accept": [
+                  "同志，他是谁？",
+                  "Tóngzhì, tā shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 1178.13,
+                  "end": 1180.11
+                }
+              },
+              "sr-wang-pergunta": {
+                "han": "王先生，他是谁？",
+                "py": "Wáng xiānsheng, tā shì shéi?",
+                "pt": "Sr. Wáng, quem é ele?",
+                "accept": [
+                  "王先生，他是谁？",
+                  "Wáng xiānsheng, tā shì shéi?"
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 915.43,
+                  "end": 917.52
+                }
+              },
+              "sra-ma": {
+                "han": "她是马太太。",
+                "py": "Tā shì Mǎ tàitai.",
+                "pt": "Ela é a sra. Mǎ.",
+                "accept": [
+                  "她是马太太。",
+                  "Tā shì Mǎ tàitai."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 974.88,
+                  "end": 976.37
+                }
+              },
+              "srta-ma": {
+                "han": "她是马小姐。",
+                "py": "Tā shì Mǎ xiǎojiě.",
+                "pt": "Ela é a srta. Mǎ.",
+                "accept": [
+                  "她是马小姐。",
+                  "Tā shì Mǎ xiǎojiě."
+                ],
+                "clip": {
+                  "url": "https://fsi-languages.yojik.eu/languages/FSI/Chinese/Standard%20Chinese/Module%2001%20ORN/FSI%20-%20Standard%20Chinese%20-%20Module%2001%20ORN%20-%20Unit%2001%20-%20Tape%201C-1.mp3",
+                  "start": 1035.52,
+                  "end": 1037.03
+                }
+              }
+            },
+            "sessions": [
+              {
+                "title": "Entender",
+                "sub": "Voz → sentido",
+                "qs": [
+                  {
+                    "k": "match",
+                    "audio": "sra-ma",
+                    "opts": [
+                      "Ela é a srta. Mǎ.",
+                      "Ela é a sra. Mǎ.",
+                      "Ela é a camarada Fāng Bǎolán."
+                    ],
+                    "ok": 1,
+                    "feedback": "太太, aqui, corresponde a ‘sra.’."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "srta-ma",
+                    "opts": [
+                      "Ela é a srta. Mǎ.",
+                      "Ela é a sra. Mǎ.",
+                      "Ela é a camarada Fāng Bǎolán."
+                    ],
+                    "ok": 0,
+                    "feedback": "小姐 aparece na gravação como ‘srta.’."
+                  },
+                  {
+                    "k": "match",
+                    "audio": "camarada-fang",
+                    "opts": [
+                      "Ela é a srta. Mǎ.",
+                      "Ele é o camarada Mǎ Mínglǐ.",
+                      "Ela é a camarada Fāng Bǎolán."
+                    ],
+                    "ok": 2,
+                    "feedback": "O título 同志 vem depois do nome."
+                  }
+                ]
+              },
+              {
+                "title": "Variar",
+                "sub": "Modelo → frase nova",
+                "qs": [
+                  {
+                    "k": "write",
+                    "audio": "sra-ma",
+                    "model": "srta-ma",
+                    "goal": "Troque o tratamento ‘sra.’ por ‘srta.’. Mantenha o sobrenome Mǎ.",
+                    "feedback": "Substitua só 太太 por 小姐."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "srta-ma",
+                    "model": "sra-ma",
+                    "goal": "Faça o inverso: troque ‘srta.’ por ‘sra.’.",
+                    "feedback": "O sobrenome fica antes de 太太."
+                  },
+                  {
+                    "k": "write",
+                    "audio": "camarada-fang",
+                    "model": "camarada-ma",
+                    "goal": "Na cena do FSI, agora apresente Mǎ Mínglǐ, um homem, com o mesmo título.",
+                    "feedback": "Na escrita, use 他 para o homem. Ambos os pronomes soam tā."
+                  }
+                ]
+              },
+              {
+                "title": "Responder",
+                "sub": "Pergunta → fala livre",
+                "qs": [
+                  {
+                    "k": "speak",
+                    "audio": "sr-wang-pergunta",
+                    "model": "sra-ma",
+                    "goal": "No exercício histórico, o sr. Wáng pergunta sobre uma pessoa. Identifique-a como a sra. Mǎ.",
+                    "feedback": "O áudio não distingue 他 de 她; aqui o contexto indica ‘ela’."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "sr-wang-pergunta",
+                    "model": "srta-ma",
+                    "goal": "Na mesma cena, identifique a pessoa como a srta. Mǎ.",
+                    "feedback": "Use 小姐 depois de 马, como aparece na gravação."
+                  },
+                  {
+                    "k": "speak",
+                    "audio": "camarada-pergunta",
+                    "model": "camarada-ma",
+                    "goal": "No diálogo da época, o interlocutor pergunta ‘quem é ele?’. Apresente o camarada Mǎ Mínglǐ.",
+                    "feedback": "Use o nome seguido de 同志; não trate o título como fórmula geral de hoje."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
